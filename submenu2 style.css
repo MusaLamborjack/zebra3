@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+}
+.tyy {
+    max-width: 100vw;
+}
+
+.header {
+    background-color: white;
+    padding-bottom: 10px;
+    width: 100%;
+    padding-right: 20px;
+    position: relative;
+}
+.menu-item {
+    display: inline-block;
+}
+
+.c2 {
+    vertical-align: middle;
+    
+}
+.submenu {
+    display: block;
+}
+.c1 {
+    padding-right: 170px;
+    padding-left: 100px;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgb(2, 192, 192);
+}
+.c3 {
+    padding: 20px;
+    padding-top: 100%;
+    padding-left: 13px;
+    padding-bottom: 27px;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+.c3:hover {
+    color: white;
+    background-color: rgb(207, 24, 24);
+}
+
+.c4 {
+    background-image: url(bg\ \(4\).jpg);
+    background-repeat: no-repeat;
+    margin-left: 40px;
+    max-width: 1300px;
+    height: 570px;
+}
+.h1 {
+    color: rgb(107, 107, 107);
+    font-weight: bold;
+}
+.h2 {
+    position: absolute;
+    top: 70px;
+    left: 800px;
+    background-color: rgb(207, 24, 24);
+}
+.h3 {
+    position: absolute;
+    top: 70px;
+    left: 1000px;
+    background-color: rgb(207, 24, 24);
+}
+.h4 {
+    position: absolute;
+    top: 70px;
+    background-color: rgb(207, 24, 24);
+}
+.h5 {
+    background-color:rgb(207, 24, 24) ;
+    width: 500px;
+    height: 250px;
+    position: absolute;
+    margin-top: 26px;
+}
+.d1 {
+    color: white;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.d2 {
+    color: rgb(253, 178, 178);
+    font-size: 35px;
+    font-family: arial;
+}
+.d3 {
+    background-image:url(wor\ \(3\).png);
+    background-repeat: no-repeat;
+    padding-bottom: 120px;
+    background-size: 70px;
+}
+.d4 {
+    padding-top: 20px;
+}
+.l1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 150px;
+    display: inline-block;
+}
+.l2 {
+    position: absolute;
+    top: 20px;
+    left: 60px;
+}
+.l3 {
+    display: block;
+}
+.l4 {
+    position: absolute;
+    left: 200px;
+    top: 20px;
+}
+.l5 {
+    margin-bottom: 10px;
+}
+.r1 {
+    width: 180px;
+    height: 80px;
+    position: absolute;
+    left: 0px;
+    text-align: center;
+    border-right: 1px solid rgb(248, 184, 184);
+    border-bottom: 1px solid rgb(248, 184, 184);
+}
+.r2 {
+    width: 180px;
+    height: 170px;
+    position: absolute;
+    top: 80px;
+    left: 0px;
+    border-right: 1px solid rgb(248, 184, 184);
+
+}
+.r3 {
+    padding-left: 60px;
+    padding-top: 20px;
+}
+.h5 {
+    display: none;
+}
+ .q1:hover .h5 {
+    display:block;
+}
+.burgermenu {
+    background-color: black;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    padding-top: 10px;
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 20px;
+    
+    
+}
+.line {
+    background-color: white;
+    height: 3px;
+    width: 20px;
+    margin-top: 5px;
+    margin-left: 15px;
+}
+
+@media screen and (min-width:825px) {
+
+    .submenu {
+        display: inline-block !important;
+    }
+
+  
+}
+
+/* @media  screen and (max-width:820px) {
+    .submenu {
+        display: none;
+    }
+} */
+
+@media screen and (max-width:825px) {
+
+    .submenu {
+        display: none;
+    }
+    .menu-item {
+        display: block;
+        padding:10px 0 10px ;
+        background-color: lightcyan;
+    }
+
+    .burgermenu {
+        display: inline-block;
+    }
+}
